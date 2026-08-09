@@ -36,4 +36,4 @@ This pipeline is written in **R** and optimized for execution in a Jupyter Noteb
 ### Required R Packages
 To install the required dependencies, run:
 ```R
-install.packages(c("dplyr", "tidyverse", "igraph", "nhanesA", "ggplot2"))
+install.packages(c("dplyr", "tidyverse", "nhanesA"))
